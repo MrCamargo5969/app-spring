@@ -13,7 +13,7 @@ import lombok.Setter;
 @Table(name = "generos")
 @Getter
 @Setter
-public class Genero {
+public class Generos {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
