@@ -18,5 +18,5 @@ public class Modos {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
     @Column(nullable = false)
-    private String nome;
+    private String descricao;
 }
