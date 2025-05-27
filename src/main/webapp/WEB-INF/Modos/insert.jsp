@@ -15,7 +15,7 @@
                     <input type="text" name="descricao" class="form-control" />
                 </div>
                 <br />
-                <button type="submit" class="btn btn-success">Salvar</button>
+                <button type="submit" class="btn btn-success">Enviar</button>
             </form>
         </div>
     </body>

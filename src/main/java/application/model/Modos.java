@@ -19,8 +19,4 @@ public class Modos {
     private long id;
     @Column(nullable = false)
     private String descricao;
-    public void setDescricao(String descricao) {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'setDescricao'");
-    }
 }
