@@ -6,5 +6,5 @@ import application.model.Modos;
 
 
 public interface ModosRepository extends CrudRepository<Modos, Long>{
-    public Modos findByDescricao(String descricao);
+    public Modos findByDescricao (String descricao);
 }
