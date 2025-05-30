@@ -38,10 +38,10 @@ public class GenerosController {
         return "/generos/list";
     }
 
-    @RequestMapping("/delete")
-    public String showDeletePage(Model ui) {
-        ui.addAttribute("generos", generoRepo.findAll());
-
+    @RequestMapping(value = "/delete", method = RequestMethod.GET)
+    public String showDeletePage(@RequestParam("id") Long id, Model ui) {
+        Generos genero = generoRepo.findById(id).orElse(null);
+        ui.addAttribute("g", genero);
         return "/generos/delete";
     }
 

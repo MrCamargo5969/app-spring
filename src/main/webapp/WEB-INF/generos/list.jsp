@@ -14,7 +14,7 @@
             <table class="table">
                 <tr>
                     <th>Id</th>
-                    <th>Plataforma</th>
+                    <th>Gênero</th>
                     <th>Editar</th>
                     <th>Deletar</th>
                 </tr>
@@ -22,8 +22,8 @@
                     <tr>
                         <td>${g.id}</td>
                         <td>${g.nome}</td>
-                        <td><a href="/generos/update" class="btn btn-warning">Editar Gêneros</a></td>
-                        <td><a href="/generos/delete" class="btn btn-danger">Excluir Gêneros</a></td>
+                        <td><a href="/generos/update" class="btn btn-warning">Editar</a></td>
+                        <td><a href="/generos/delete?id=${g.id}" class="btn btn-danger">Excluir</a></td>
                     </tr>
                 </c:forEach>
             </table>
