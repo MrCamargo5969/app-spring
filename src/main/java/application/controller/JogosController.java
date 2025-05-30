@@ -85,8 +85,8 @@ public class JogosController {
         ui.addAttribute("plataformas", plataformasRepository.findAll());
         ui.addAttribute("generos", generosRepository.findAll());
         ui.addAttribute("modos", modosRepository.findAll());
-        ui.addAttribute("jogos", jogosRepository.findAll());
-        return "/plataformas/update";
+        ui.addAttribute("jogos", jogosRepository.findById(id).get());
+        return "/jogos/update";
     }
 
     @RequestMapping(value = "/update", method = RequestMethod.POST)
@@ -124,12 +124,12 @@ public class JogosController {
         }
         return "redirect:/jogos";
     }
-        @RequestMapping(value = "/delete")
-    public String delete(@RequestParam("id") long id, Model ui){
+        @RequestMapping(value = "/delete/{id}", method = RequestMethod.GET)
+    public String delete(@PathVariable long id, Model ui){
         Optional<Jogos> resultado = jogosRepository.findById(id);
         if(resultado.isPresent()) {
             ui.addAttribute("jogos", resultado.get());
-            return "jogos/formDelete";
+            return "jogos/delete";
         }
         return "redirect:/jogos/list";
     }

@@ -6,6 +6,7 @@
     <head>
         <meta charset="UTF-8">
         <title>Novo Modo</title>
+        <link href="/css/bootstrap.min.css" rel="stylesheet" />
         <form action="/modos/insert" method="post">
     </head>
     <body>

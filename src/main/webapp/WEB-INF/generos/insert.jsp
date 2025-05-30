@@ -5,6 +5,7 @@
         <meta charset="UTF-8">
         <title>Novo Gênero</title>
         <link href="/css/bootstrap.min.css" rel="stylesheet" />
+        
     </head>
     <body>
         <div class="container">
