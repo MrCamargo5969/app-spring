@@ -11,10 +11,12 @@
         <div class="container">
             <h1>Gêneros</h1>
             <a href="/generos/insert" class="btn btn-primary">Novo Gênero</a>
+            <a href="/generos/delete" class="btn btn-danger">Excluir Gêneros</a>
+            <a href="/generos/update" class="btn btn-warning">Editar Gêneros</a>
             <table class="table">
                 <tr>
-                    <th>id</th>
-                    <th>nome</th>
+                    <th>ID</th>
+                    <th>Nome</th>
                 </tr>
                 <c:forEach var="g" items="${generos}">
                     <tr>
