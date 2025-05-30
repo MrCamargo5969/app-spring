@@ -6,6 +6,7 @@
     <head>
         <meta charset="UTF-8">
         <title>Remover Modo</title>
+        <link href="/css/bootstrap.min.css" rel="stylesheet" />
     </head>
         <body>
             <div class="container"><h1>Remover Modo!</h1>

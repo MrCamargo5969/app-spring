@@ -6,6 +6,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/css/bootstrap.min.css" rel="stylesheet" />
     <title>Jogo</title>
 </head>
 <body>
@@ -14,7 +15,7 @@
             <form action="/jogos/insert" method="post">
                 <div>
                     <label for="nome" class="form-label">Nome:</label>
-                    <input type ="text" name="titulo"/>
+                    <input type ="text" name="titulo" class="form-control"/>
                 </div>
                 <div>
                     <label>Modos</label>

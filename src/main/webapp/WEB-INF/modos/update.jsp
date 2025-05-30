@@ -6,6 +6,7 @@
     <head>
         <meta charset="UTF-8">
         <title>Nova Modo</title>
+        <link href="/css/bootstrap.min.css" rel="stylesheet" />
     </head>
         <body>
             <h1>Novo Modos!</h1>
